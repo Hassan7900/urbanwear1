@@ -1,0 +1,47 @@
+name: urbanwear1
+description: A new Flutter project.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core UI & Icons
+  cupertino_icons: ^1.0.8
+  iconsax_flutter: ^1.0.1  # latest stable version
+
+  # Utilities & State Management
+  flutter_riverpod: ^3.0.3  # latest stable version
+  mask_text_input_formatter: ^2.9.0
+  dotted_line: ^3.2.3
+
+  # Media & Assets
+  image_picker: ^1.2.0
+  cached_network_image: ^3.4.1
+  google_fonts: ^6.3.2
+  shared_preferences: ^2.2.2
+
+  # Phone number input with country picker
+  intl_phone_field: ^3.2.0
+  curved_navigation_bar: ^1.0.6
+  firebase_core: ^4.2.0
+  firebase_auth: ^6.1.1
+  cloud_firestore: ^6.0.3
+  provider: ^6.1.5+1
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
